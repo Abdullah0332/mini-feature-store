@@ -113,8 +113,7 @@ Seeds 1, 2 and 3 were also run with `--seed`. The naive offline AUC was 0.7518, 
 
 ## Not run yet
 
-- The GitHub Actions workflow in `.github/workflows/tests.yml`, which runs `pytest -q` on Python 3.10 and 3.13. It has been written but never executed, because the repository has not been pushed. It needs a GitHub repository with Actions enabled.
-- Python 3.10. The workflow lists it, but the tests were only run locally on 3.13.9. pandas 3 does not support Python 3.10, so that job will install pandas 2.x.
+- Python 3.11 and 3.12. The GitHub Actions workflow runs `pytest -q` on 3.10 and 3.13 only (both passed on 20 December 2026); locally only 3.13.9 was run.
 - Any real dataset. Running the experiment on real data needs an event log with trustworthy event timestamps and labels.
 - A Redis backend. `OnlineStore` is a two-method protocol that Redis would fit, but no Redis implementation exists in this repository. It would need the `redis` package and a running Redis server.
 - Performance measurements. No latency or throughput numbers were taken for either online backend.
