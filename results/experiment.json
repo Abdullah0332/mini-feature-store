@@ -1,0 +1,17 @@
+{
+  "data": "synthetic",
+  "seed": 7,
+  "n_customers": 2000,
+  "n_transactions": 54534,
+  "n_train": 36379,
+  "n_test": 18155,
+  "chargeback_rate": 0.0473,
+  "feature_history_rows": 168548,
+  "offline_online_mismatched_values": 0,
+  "auc": {
+    "naive_join_offline_test": 0.7819,
+    "naive_join_served": 0.6618,
+    "point_in_time_offline_test": 0.6666,
+    "point_in_time_served": 0.6666
+  }
+}
