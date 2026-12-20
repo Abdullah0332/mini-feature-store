@@ -67,7 +67,7 @@ customer_activity = FeatureView(
 
 ## How to run
 
-Python 3.10 or newer. No API keys, no Docker, no network access after installation.
+Python 3.11 or newer. No API keys, no Docker, no network access after installation.
 
 ```bash
 python3 -m venv .venv
@@ -113,7 +113,7 @@ Seeds 1, 2 and 3 were also run with `--seed`. The naive offline AUC was 0.7518, 
 
 ## Not run yet
 
-- Python 3.11 and 3.12. The GitHub Actions workflow runs `pytest -q` on 3.10 and 3.13 only (both passed on 20 December 2026); locally only 3.13.9 was run.
+- Python 3.12 and 3.14. The GitHub Actions workflow runs `pytest -q` on 3.11 and 3.15 only (both passed on 20 December 2026); locally 3.13.9 and 3.15.3 were run.
 - Any real dataset. Running the experiment on real data needs an event log with trustworthy event timestamps and labels.
 - A Redis backend. `OnlineStore` is a two-method protocol that Redis would fit, but no Redis implementation exists in this repository. It would need the `redis` package and a running Redis server.
 - Performance measurements. No latency or throughput numbers were taken for either online backend.
